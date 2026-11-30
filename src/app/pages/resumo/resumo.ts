@@ -8,15 +8,23 @@ import { Caronas } from '../../services/caronas';
 })
 export class Resumo {
   servico = inject(Caronas);
-  kgCo2PorCarro = 2;
+
+  kmPorCarona = 10;
+  gramasCo2PorKm = 117;
+
+  get kgCo2PorCarro() {
+    return (this.kmPorCarona * this.gramasCo2PorKm) / 1000;
+  }
 
   get realizadas() {
     return this.servico.caronas.filter(c => c.concluida);
   }
+
   get carrosEvitados() {
     return this.realizadas.reduce((total, c) => total + c.vagas, 0);
   }
+
   get co2Evitado() {
-    return this.carrosEvitados * this.kgCo2PorCarro;
+    return Number((this.carrosEvitados * this.kgCo2PorCarro).toFixed(1));
   }
 }
