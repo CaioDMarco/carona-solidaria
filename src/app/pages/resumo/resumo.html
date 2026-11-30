@@ -1,4 +1,34 @@
-<h2>Resumo do impacto</h2>
-<p>Caronas realizadas: {{ realizadas.length }}</p>
-<p>Carros a menos na rua: {{ carrosEvitados }}</p>
-<p>CO₂ evitado (estimativa): {{ co2Evitado }} kg</p>
+
+<div class="pagina-resumo">
+
+  <header class="cabecalho-resumo">
+    <h1>Resumo do impacto</h1>
+    <p>Veja os resultados positivos das caronas compartilhadas.</p>
+  </header>
+
+  <section class="painel-resumo">
+
+    <div class="card-impacto">
+      <span class="icone">🚗</span>
+      <h3>Caronas realizadas</h3>
+      <p class="valor">{{ realizadas.length }}</p>
+      <span class="descricao">Viagens concluídas</span>
+    </div>
+
+    <div class="card-impacto">
+      <span class="icone">🛣️</span>
+      <h3>Carros a menos na rua</h3>
+      <p class="valor">{{ carrosEvitados }}</p>
+      <span class="descricao">Estimativa de veículos evitados</span>
+    </div>
+
+    <div class="card-impacto">
+      <span class="icone">🌱</span>
+      <h3>CO₂ evitado</h3>
+      <p class="valor">{{ co2Evitado }} <small>kg</small></p>
+      <span class="descricao">Estimativa de emissão evitada</span>
+    </div>
+
+  </section>
+
+</div>

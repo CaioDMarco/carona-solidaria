@@ -1,5 +1,17 @@
-<nav>
-  <a routerLink="/">Caronas</a> |
-  <a routerLink="/resumo">Resumo</a>
+
+<nav class="menu-navegacao">
+
+  <a routerLink="/"
+     routerLinkActive="ativo"
+     [routerLinkActiveOptions]="{exact: true}">
+    Caronas
+  </a>
+
+  <a routerLink="/resumo"
+     routerLinkActive="ativo">
+    Resumo
+  </a>
+
 </nav>
+
 <router-outlet />

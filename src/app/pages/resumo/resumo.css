@@ -1,0 +1,131 @@
+
+/* ================================
+   ESTRUTURA DA PÁGINA
+================================ */
+
+.pagina-resumo {
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+/* ================================
+   CABEÇALHO
+================================ */
+
+.cabecalho-resumo {
+  margin-bottom: 35px;
+  border-left: 5px solid var(--cor-principal);
+  padding-left: 18px;
+}
+
+.cabecalho-resumo h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.cabecalho-resumo p {
+  font-size: 14px;
+  color: var(--cor-texto-secundario);
+}
+
+/* ================================
+   PAINEL DE INDICADORES
+================================ */
+
+.painel-resumo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* ================================
+   CARTÕES DE IMPACTO
+================================ */
+
+.card-impacto {
+  background: var(--cor-caixa);
+  border: 1px solid var(--cor-borda);
+  border-radius: 12px;
+  padding: 25px;
+  min-height: 210px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+  border-top: 3px solid var(--cor-principal);
+}
+
+.card-impacto:hover {
+  transform: translateY(-5px);
+  border-color: var(--cor-principal);
+  box-shadow: 0 8px 20px rgba(229, 9, 20, 0.15);
+}
+
+/* ================================
+   ÍCONES
+================================ */
+
+.icone {
+  font-size: 30px;
+  display: block;
+  margin-bottom: 18px;
+}
+
+/* ================================
+   TÍTULOS DOS CARTÕES
+================================ */
+
+.card-impacto h3 {
+  font-size: 15px;
+  color: #cccccc;
+  margin-bottom: 15px;
+}
+
+/* ================================
+   VALORES
+================================ */
+
+.card-impacto .valor {
+  font-size: 36px;
+  font-weight: bold;
+  color: var(--cor-principal);
+  margin-bottom: 8px;
+}
+
+.card-impacto .valor small {
+  font-size: 18px;
+}
+
+/* ================================
+   DESCRIÇÃO
+================================ */
+
+.descricao {
+  color: #888888;
+  font-size: 12px;
+}
+
+/* ================================
+   RESPONSIVIDADE
+================================ */
+
+@media (max-width: 800px) {
+  .painel-resumo {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .pagina-resumo {
+    padding: 20px;
+  }
+
+  .painel-resumo {
+    grid-template-columns: 1fr;
+  }
+
+  .cabecalho-resumo h1 {
+    font-size: 24px;
+  }
+}

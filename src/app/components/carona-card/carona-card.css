@@ -1,14 +1,22 @@
+
 .card {
   display: flex;
   gap: 12px;
   align-items: center;
   padding: 10px;
-  border: 1px solid #ccc;
+  background: #292929;
+  border: 1px solid #383838;
   border-radius: 8px;
   margin-bottom: 8px;
+  color: #ffffff;
+  transition: 0.3s;
 }
+
+/* CARONA CONCLUÍDA */
 .concluida {
-  background: #c8f0c8;
-  border-color: #4caf50;
+  background: #351719;
+  border-color: #792b30;
+  color: #ffffff;
   text-decoration: line-through;
+  opacity: 0.85;
 }

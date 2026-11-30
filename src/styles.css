@@ -111,3 +111,50 @@ p {
   background-color: var(--cor-principal);
   color: white;
 }
+
+/* MENU DE NAVEGAÇÃO */
+
+.menu-navegacao {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 35px;
+  background: #1c1c1c;
+  border-bottom: 2px solid #e50914;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* LINKS DO MENU */
+
+.menu-navegacao a {
+  color: #aaaaaa;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 7px;
+  transition: all 0.3s ease;
+}
+
+/* EFEITO HOVER */
+
+.menu-navegacao a:hover {
+  background: #333333;
+  color: #ffffff;
+}
+
+/* ABA ATIVA */
+
+.menu-navegacao a.ativo {
+  background: #e50914;
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(229, 9, 20, 0.3);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+  .menu-navegacao {
+    padding: 15px 20px;
+  }
+}
