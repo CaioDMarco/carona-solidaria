@@ -1,0 +1,134 @@
+
+/* Fundo geral */
+.pagina-home {
+  min-height: 100vh;
+  padding: 40px;
+  background: #111111;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho */
+.cabecalho {
+  margin-bottom: 30px;
+  border-left: 5px solid #e50914;
+  padding-left: 18px;
+}
+
+.cabecalho h1 {
+  font-size: 30px;
+  margin: 0 0 8px;
+  color: #ffffff;
+}
+
+.cabecalho p {
+  color: #aaaaaa;
+  margin: 0;
+}
+
+/* Caixas principais */
+.caixa-formulario,
+.caixa-caronas {
+  background: #1c1c1c;
+  border: 1px solid #333333;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Títulos */
+.caixa-formulario h2,
+.caixa-caronas h2 {
+  color: #ff303a;
+  font-size: 21px;
+  margin-top: 0;
+  margin-bottom: 22px;
+}
+
+/* Organização dos campos */
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo label {
+  color: #dddddd;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Campos de preenchimento */
+.campo input {
+  background: #292929;
+  border: 1px solid #444444;
+  border-radius: 8px;
+  padding: 13px;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.campo input:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 5px rgba(229, 9, 20, 0.4);
+}
+
+/* Botão */
+.botao-adicionar {
+  margin-top: 22px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 22px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.botao-adicionar:hover {
+  background: #b80710;
+  transform: translateY(-2px);
+}
+
+/* Lista de caronas */
+.lista-caronas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+/* Mensagem quando não existem caronas */
+.mensagem-vazia {
+  color: #999999;
+  background: #292929;
+  border: 1px dashed #555555;
+  border-radius: 8px;
+  padding: 25px;
+  text-align: center;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+  .pagina-home {
+    padding: 20px;
+  }
+
+  .formulario {
+    grid-template-columns: 1fr;
+  }
+
+  .cabecalho h1 {
+    font-size: 24px;
+  }
+}
