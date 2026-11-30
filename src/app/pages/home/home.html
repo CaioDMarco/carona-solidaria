@@ -1,0 +1,16 @@
+<h2>Oferecer carona</h2>
+<input [(ngModel)]="origem" placeholder="Origem">
+<input [(ngModel)]="destino" placeholder="Destino">
+<input [(ngModel)]="horario" type="time">
+<input [(ngModel)]="vagas" type="number" min="1">
+<button (click)="adicionar()">Adicionar</button>
+
+<h2>Caronas oferecidas</h2>
+@for (c of servico.caronas; track c.id) {
+  <app-carona-card
+    [carona]="c"
+    (concluir)="servico.alternarConcluida($event)"
+    (remover)="servico.remover($event)" />
+} @empty {
+  <p>Nenhuma carona cadastrada.</p>
+}

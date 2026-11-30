@@ -1,0 +1,14 @@
+.card {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+.concluida {
+  background: #c8f0c8;
+  border-color: #4caf50;
+  text-decoration: line-through;
+}

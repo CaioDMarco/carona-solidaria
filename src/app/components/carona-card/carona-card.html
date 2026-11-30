@@ -1,0 +1,8 @@
+<div class="card" [class.concluida]="carona().concluida">
+  <strong>{{ carona().origem }} → {{ carona().destino }}</strong>
+  <span>{{ carona().horario }} · {{ carona().vagas }} vaga(s)</span>
+  <button (click)="concluir.emit(carona().id)">
+    {{ carona().concluida ? 'Desfazer' : 'Concluir' }}
+  </button>
+  <button (click)="remover.emit(carona().id)">Remover</button>
+</div>
