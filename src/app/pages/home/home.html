@@ -1,11 +1,12 @@
-
 <div class="pagina-home">
 
+  <!-- Cabeçalho que apresenta o nome e a finalidade da aplicação. -->
   <header class="cabecalho">
     <h1>Central de Caronas</h1>
     <p>Organize e gerencie suas viagens.</p>
   </header>
 
+  <!-- Área responsável pelo formulário de cadastro de novas caronas. -->
   <section class="caixa-formulario">
 
     <h2>Oferecer carona</h2>
@@ -14,44 +15,55 @@
 
       <div class="campo">
         <label>Origem</label>
+        <!-- O ngModel conecta o campo à variável origem, atualizando seu valor
+             conforme o usuário digita. -->
         <input [(ngModel)]="origem" placeholder="Digite a origem">
       </div>
 
       <div class="campo">
         <label>Destino</label>
+        <!-- Mantém o destino digitado pelo usuário na variável destino. -->
         <input [(ngModel)]="destino" placeholder="Digite o destino">
       </div>
 
       <div class="campo">
         <label>Horário</label>
+        <!-- Permite escolher o horário da carona e guarda o valor na variável horario. -->
         <input [(ngModel)]="horario" type="time">
       </div>
 
       <div class="campo">
         <label>Vagas disponíveis</label>
+        <!-- Recebe a quantidade de vagas e impede valores menores que 1. -->
         <input [(ngModel)]="vagas" type="number" min="1" placeholder="Quantidade">
       </div>
 
     </div>
 
+    <!-- Chama a função adicionar() da página quando o usuário clica no botão. -->
     <button class="botao-adicionar" (click)="adicionar()">
       + Adicionar carona
     </button>
 
   </section>
 
+  <!-- Área onde são exibidas as caronas cadastradas no sistema. -->
   <section class="caixa-caronas">
 
     <h2>Caronas oferecidas</h2>
 
     <div class="lista-caronas">
 
+      <!-- Percorre a lista de caronas do service e cria um card para cada uma.
+           O track c.id identifica cada carona pelo seu id, ajudando o Angular
+           a acompanhar os itens da lista. -->
       @for (c of servico.caronas; track c.id) {
         <app-carona-card
           [carona]="c"
           (concluir)="servico.alternarConcluida($event)"
           (remover)="servico.remover($event)" />
       } @empty {
+        <!-- Exibe esta mensagem quando não existe nenhuma carona cadastrada. -->
         <p class="mensagem-vazia">
           Nenhuma carona cadastrada.
         </p>

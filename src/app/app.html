@@ -1,12 +1,17 @@
-
+<!-- Menu principal que permite navegar entre as páginas da aplicação. -->
 <nav class="menu-navegacao">
 
+  <!-- Leva o usuário para a página inicial.
+       O routerLinkActive adiciona a classe ativo quando essa rota está selecionada.
+       O exact: true garante que a classe seja aplicada somente na rota inicial. -->
   <a routerLink="/"
      routerLinkActive="ativo"
      [routerLinkActiveOptions]="{exact: true}">
     Caronas
   </a>
 
+  <!-- Direciona o usuário para a página de resumo e destaca o link
+       quando essa página estiver selecionada. -->
   <a routerLink="/resumo"
      routerLinkActive="ativo">
     Resumo
@@ -14,4 +19,6 @@
 
 </nav>
 
+<!-- Local onde o Angular exibe o conteúdo da página correspondente
+     à rota selecionada, sem precisar recarregar toda a aplicação. -->
 <router-outlet />

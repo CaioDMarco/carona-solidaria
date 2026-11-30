@@ -1,8 +1,17 @@
 <div class="card" [class.concluida]="carona().concluida">
+  <!-- Exibe a origem e o destino da carona. A classe concluida é aplicada
+       automaticamente quando a carona já foi finalizada. -->
   <strong>{{ carona().origem }} → {{ carona().destino }}</strong>
+
+  <!-- Mostra o horário da carona e a quantidade de vagas disponíveis. -->
   <span>{{ carona().horario }} · {{ carona().vagas }} vaga(s)</span>
+
+  <!-- Envia o id da carona para o componente pai quando o botão é clicado.
+       O texto muda conforme o status atual, permitindo concluir ou desfazer. -->
   <button (click)="concluir.emit(carona().id)">
     {{ carona().concluida ? 'Desfazer' : 'Concluir' }}
   </button>
+
+  <!-- Envia o id da carona para o componente pai realizar sua remoção. -->
   <button (click)="remover.emit(carona().id)">Remover</button>
 </div>
