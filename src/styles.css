@@ -1,1 +1,113 @@
-/* You can add global styles to this file, and also import other style files */
+/* ================================
+   CONFIGURAÇÕES GERAIS
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #111111;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+/* ================================
+   PALETA DE CORES
+================================ */
+
+:root {
+  --cor-principal: #e50914;
+  --cor-hover: #b80710;
+  --cor-fundo: #111111;
+  --cor-caixa: #1c1c1c;
+  --cor-campo: #292929;
+  --cor-borda: #383838;
+  --cor-texto: #ffffff;
+  --cor-texto-secundario: #aaaaaa;
+}
+
+/* ================================
+   TÍTULOS
+================================ */
+
+h1, h2, h3 {
+  color: var(--cor-texto);
+}
+
+/* ================================
+   BOTÕES GERAIS
+================================ */
+
+button {
+  background-color: var(--cor-principal);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: var(--cor-hover);
+}
+
+/* ================================
+   CAMPOS DE TEXTO
+================================ */
+
+input, select, textarea {
+  background-color: var(--cor-campo);
+  color: white;
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 12px;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--cor-principal);
+  box-shadow: 0 0 5px rgba(229, 9, 20, 0.3);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #888888;
+}
+
+/* ================================
+   CAIXAS E PAINÉIS
+================================ */
+
+.caixa {
+  background-color: var(--cor-caixa);
+  border: 1px solid var(--cor-borda);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* ================================
+   TEXTOS SECUNDÁRIOS
+================================ */
+
+p {
+  color: var(--cor-texto-secundario);
+}
+
+/* ================================
+   SELEÇÃO DE TEXTO
+================================ */
+
+::selection {
+  background-color: var(--cor-principal);
+  color: white;
+}

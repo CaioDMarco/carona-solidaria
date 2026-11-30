@@ -1,16 +1,64 @@
-<h2>Oferecer carona</h2>
-<input [(ngModel)]="origem" placeholder="Origem">
-<input [(ngModel)]="destino" placeholder="Destino">
-<input [(ngModel)]="horario" type="time">
-<input [(ngModel)]="vagas" type="number" min="1">
-<button (click)="adicionar()">Adicionar</button>
 
-<h2>Caronas oferecidas</h2>
-@for (c of servico.caronas; track c.id) {
-  <app-carona-card
-    [carona]="c"
-    (concluir)="servico.alternarConcluida($event)"
-    (remover)="servico.remover($event)" />
-} @empty {
-  <p>Nenhuma carona cadastrada.</p>
-}
+<div class="pagina-home">
+
+  <header class="cabecalho">
+    <h1>Central de Caronas</h1>
+    <p>Organize e gerencie suas viagens.</p>
+  </header>
+
+  <section class="caixa-formulario">
+
+    <h2>Oferecer carona</h2>
+
+    <div class="formulario">
+
+      <div class="campo">
+        <label>Origem</label>
+        <input [(ngModel)]="origem" placeholder="Digite a origem">
+      </div>
+
+      <div class="campo">
+        <label>Destino</label>
+        <input [(ngModel)]="destino" placeholder="Digite o destino">
+      </div>
+
+      <div class="campo">
+        <label>Horário</label>
+        <input [(ngModel)]="horario" type="time">
+      </div>
+
+      <div class="campo">
+        <label>Vagas disponíveis</label>
+        <input [(ngModel)]="vagas" type="number" min="1" placeholder="Quantidade">
+      </div>
+
+    </div>
+
+    <button class="botao-adicionar" (click)="adicionar()">
+      + Adicionar carona
+    </button>
+
+  </section>
+
+  <section class="caixa-caronas">
+
+    <h2>Caronas oferecidas</h2>
+
+    <div class="lista-caronas">
+
+      @for (c of servico.caronas; track c.id) {
+        <app-carona-card
+          [carona]="c"
+          (concluir)="servico.alternarConcluida($event)"
+          (remover)="servico.remover($event)" />
+      } @empty {
+        <p class="mensagem-vazia">
+          Nenhuma carona cadastrada.
+        </p>
+      }
+
+    </div>
+
+  </section>
+
+</div>
